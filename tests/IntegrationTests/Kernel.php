@@ -30,7 +30,7 @@ class Kernel extends BaseKernel
 
     public function getCacheDir(): string
     {
-        return __DIR__ . '/cache/' . \spl_object_hash($this);
+        return __DIR__ . '/cache/' . \spl_object_id($this);
     }
 
     protected function configureContainer(ContainerBuilder $container, LoaderInterface $loader): void

@@ -13,7 +13,7 @@ help:
     echo >&2 ""
 
 [doc("Run project's tests suits on different PHP versions")]
-test: (_test "8.1") (_test "8.2") (_test "8.3") (_test "8.4") (_test "8.5")
+test: (_test "8.1") (_test "8.2") (_test "8.3") (_test "8.4") (_test "8.5") (_test "8.6")
 
 [doc("Run PHPStan on the project")]
 phpstan: (_run "8.1" "vendor/bin/simple-phpunit --version && composer tools:upgrade:phpstan && composer tools:run:phpstan")
