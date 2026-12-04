@@ -17,6 +17,8 @@ jobs:
     with:
       publish-summary: true
       phpunit-lowest-fix: 9.6.13
+      php-version-matrix: '["8.1", "8.2", "8.3", "8.4", "8.5", "8.6"]'
+      php-version-highest: '8.6'
 
   phplint:
     uses: jblab/github-workflows/.github/workflows/phplint.yaml@main
